@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SG ÉTUDES · Bureau d'études BTP à La Réunion</title>
+<meta name="description" content="SG ÉTUDES, bureau d'études BTP à La Réunion : maîtrise d'œuvre, assistance à maîtrise d'ouvrage, OPC, méthodes et synthèse, économie de la construction.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --marine:#1F3864; --bleu:#2E75B6; --bleu-clair:#8FB4E0;
+  --blanc:#fff; --gris-1:#F5F7FA; --gris-2:#E6EBF1; --gris-3:#C9D2DD; --texte:#1c2433; --doux:#4a566a;
+  --max:1120px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--texte);background:var(--blanc);overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;color:var(--marine);line-height:1.12;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--gris-2);backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;padding-top:6px;padding-bottom:6px}
+.logo{display:block;line-height:0;text-decoration:none}
+.logo svg{height:54px;width:auto;display:block}
+.logo .plein{display:none}
+nav ul{list-style:none;display:flex;gap:6px}
+nav a{display:block;padding:12px 14px;text-decoration:none;font-weight:600;font-size:15px;color:var(--marine);border-radius:4px;min-height:44px}
+nav a:hover{background:var(--gris-1)}
+nav a.cta{background:var(--marine);color:#fff}
+nav a.cta:hover{background:var(--bleu)}
+@media(min-width:760px){.logo svg{height:62px}.logo .plein{display:block}.logo .court{display:none}}
+@media(max-width:759px){
+  .bar{flex-wrap:wrap;padding-top:8px;padding-bottom:4px}
+  nav{width:100%}
+  nav ul{justify-content:space-between;gap:0}
+  nav a{padding:10px 6px;font-size:14.5px}
+}
+
+/* Accroche */
+.hero{position:relative;padding:clamp(48px,9vw,120px) 0 clamp(56px,9vw,110px);background:
+  linear-gradient(var(--gris-2) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(90deg,var(--gris-2) 1px,transparent 1px) 0 0/48px 48px,var(--blanc);
+  border-bottom:1px solid var(--gris-2);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 45%,rgba(255,255,255,.35) 100%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:40px;grid-template-columns:1fr}
+.etiq{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bleu);margin-bottom:22px}
+.etiq::before{content:"";width:28px;height:2px;background:var(--bleu)}
+h1{font-size:clamp(38px,8.2vw,76px);max-width:12ch}
+h1 em{font-style:normal;color:var(--bleu)}
+.hero p.lead{margin-top:26px;font-size:clamp(18px,2.4vw,21px);max-width:34em;color:var(--doux)}
+.hero .actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;font:700 15.5px Manrope,Arial,sans-serif;text-decoration:none;border:2px solid var(--marine);color:var(--marine);background:transparent;border-radius:3px;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--marine);color:#fff}
+.btn.plein{background:var(--marine);color:#fff}
+.btn.plein:hover{background:var(--bleu);border-color:var(--bleu)}
+.btn.clair{border-color:#fff;color:#fff}
+.btn.clair:hover{background:#fff;color:var(--marine)}
+.btn.blanc{background:#fff;border-color:#fff;color:var(--marine)}
+.btn.blanc:hover{background:var(--bleu-clair);border-color:var(--bleu-clair)}
+.visee{display:none}
+@media(min-width:900px){
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:center}
+  .visee{display:block}
+}
+.visee svg{width:100%;height:auto;max-width:400px;margin-left:auto;display:block}
+
+/* Sections */
+section{padding:clamp(56px,8vw,104px) 0}
+.sec-t{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+.sec-t .n{font:500 14px 'Space Grotesk',sans-serif;color:var(--bleu);letter-spacing:.1em;white-space:nowrap}
+.sec-t h2{font-size:clamp(28px,5vw,44px)}
+.rule{height:1px;background:var(--gris-3);position:relative;margin:0 0 clamp(28px,5vw,48px)}
+.rule::before,.rule::after{content:"";position:absolute;top:-5px;width:1px;height:11px;background:var(--marine)}
+.rule::before{left:0}.rule::after{right:0}
+.intro{max-width:36em;color:var(--doux);margin-bottom:clamp(28px,5vw,48px);font-size:18px}
+
+/* Missions */
+.missions{list-style:none;border-top:1px solid var(--marine)}
+.missions li{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:24px 0;border-bottom:1px solid var(--gris-3)}
+.missions .k{font:500 14px 'Space Grotesk',sans-serif;color:var(--bleu);padding-top:5px}
+.missions h3{font-size:clamp(22px,3.2vw,28px)}
+.missions h3 small{font:600 13px Manrope,sans-serif;letter-spacing:.12em;color:var(--bleu);margin-left:8px}
+.missions h3 small.long{display:block;margin:6px 0 0;font-size:12px;line-height:1.5}
+.missions p{grid-column:2;color:var(--doux);max-width:38em}
+@media(min-width:900px){
+  .missions li{grid-template-columns:64px 340px 1fr;align-items:baseline;gap:24px;padding:30px 0}
+  .missions p{grid-column:auto}
+}
+
+/* Méthode */
+#methode{background:var(--gris-1);border-top:1px solid var(--gris-2);border-bottom:1px solid var(--gris-2)}
+.etapes{list-style:none;display:grid;gap:0;grid-template-columns:1fr;counter-reset:e}
+.etapes li{position:relative;padding:0 0 34px 54px;counter-increment:e}
+.etapes li::before{content:"";position:absolute;left:15px;top:36px;bottom:2px;width:1px;background:var(--bleu)}
+.etapes li:last-child::before{display:none}
+.etapes li::after{content:counter(e);position:absolute;left:0;top:0;width:31px;height:31px;border:2px solid var(--marine);background:#fff;border-radius:50%;font:700 14px 'Space Grotesk',sans-serif;color:var(--marine);display:grid;place-items:center}
+.etapes h3{font-size:22px;margin-bottom:6px}
+.etapes p{color:var(--doux)}
+@media(min-width:900px){
+  .etapes{grid-template-columns:repeat(4,1fr);gap:28px}
+  .etapes li{padding:58px 0 0 0}
+  .etapes li::before{left:44px;right:-28px;top:15px;bottom:auto;width:auto;height:1px}
+  .etapes li:last-child::before{display:none}
+  .etapes li::after{left:0;top:0}
+}
+
+/* Dalon */
+#dalon{background:var(--marine);color:#fff;position:relative;overflow:hidden}
+#dalon::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/40px 40px,
+  linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/40px 40px;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
+#dalon .wrap{position:relative}
+#dalon h2{color:#fff}
+#dalon .n{color:var(--bleu-clair)}
+#dalon .rule{background:rgba(255,255,255,.35)}
+#dalon .rule::before,#dalon .rule::after{background:#fff}
+#dalon p{max-width:36em;font-size:19px;color:#dbe5f3;margin-bottom:30px}
+#dalon .marque{font:700 13px Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--bleu-clair);margin-bottom:14px}
+
+/* Zone */
+.zone{display:grid;gap:30px;grid-template-columns:1fr;align-items:center}
+.zone .gros{font:700 clamp(84px,22vw,200px)/0.9 'Space Grotesk',sans-serif;color:var(--marine);position:relative;display:inline-block;padding:18px 26px;letter-spacing:-.04em}
+.zone .gros i{position:absolute;width:18px;height:18px}
+.zone .gros i::before,.zone .gros i::after{content:"";position:absolute;background:var(--bleu)}
+.zone .gros i::before{left:8px;top:0;width:2px;height:18px}.zone .gros i::after{top:8px;left:0;height:2px;width:18px}
+.zone .gros i:nth-child(1){left:0;top:0}.zone .gros i:nth-child(2){right:0;top:0}.zone .gros i:nth-child(3){left:0;bottom:0}.zone .gros i:nth-child(4){right:0;bottom:0}
+.zone p{font-size:19px;color:var(--doux);max-width:30em}
+@media(min-width:820px){.zone{grid-template-columns:auto 1fr;gap:56px}}
+
+/* Références */
+.refs{border:2px dashed var(--gris-3);background:var(--gris-1);padding:clamp(28px,5vw,48px);text-align:center;color:#6a7588;font-weight:600;border-radius:3px}
+.refs small{display:block;font-weight:500;margin-top:6px;font-size:14.5px}
+
+/* Contact */
+#contact{background:var(--gris-1);border-top:1px solid var(--gris-2)}
+.contact{display:grid;gap:36px;grid-template-columns:1fr}
+.contact dl{display:grid;gap:18px}
+.contact dt{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bleu);margin-bottom:2px}
+.contact dd{font-size:19px;color:var(--marine);font-weight:600;word-break:break-word}
+.contact dd.vide{color:#6a7588;font-weight:500}
+.contact .mail{font-size:clamp(20px,5vw,26px);color:var(--marine)}
+@media(min-width:820px){.contact{grid-template-columns:1fr 1fr;gap:64px}}
+
+/* Pied */
+footer{background:#14264a;color:#c4d0e4;padding:34px 0 28px;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;align-items:center}
+footer a{color:#fff}
+.mentions{margin-top:20px;font-size:12px;line-height:1.6;color:#8ea3c4;width:100%}
+.mentions b{display:block;color:#c9d6ea;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;margin-bottom:4px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header{position:static}}
+</style>
+</head>
+<body>
+<a class="sr" href="#contenu">Aller au contenu</a>
+
+<!-- Logo : mêmes tracés que la version d'en-tête validée (badge rond + titre) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="arc" d="M 30 120 A 90 90 0 0 1 210 120"/>
+    <path id="arc2" d="M 22 120 A 98 98 0 0 0 218 120"/>
+    <g id="badge">
+      <circle cx="120" cy="120" r="112" fill="none" stroke="#1F3864" stroke-width="5"/>
+      <circle cx="120" cy="120" r="106" fill="none" stroke="#1F3864" stroke-width="1.5"/>
+      <circle cx="120" cy="120" r="76" fill="none" stroke="#1F3864" stroke-width="2"/>
+      <text font-family="Manrope,Arial" font-weight="800" font-size="21" fill="#1F3864" letter-spacing="5"><textPath href="#arc" startOffset="50%" text-anchor="middle">SG ÉTUDES</textPath></text>
+      <text font-family="Manrope,Arial" font-weight="700" font-size="12" fill="#2E75B6" letter-spacing="2.6"><textPath href="#arc2" startOffset="50%" text-anchor="middle">BUREAU D'ÉTUDES BTP · 974</textPath></text>
+      <text x="26" y="124" font-family="Manrope,Arial" font-weight="800" font-size="9" fill="#2E75B6">★</text>
+      <text x="206" y="124" font-family="Manrope,Arial" font-weight="800" font-size="9" fill="#2E75B6">★</text>
+      <g transform="translate(120,120) scale(0.95)">
+        <circle r="44" fill="#fff" stroke="#1F3864" stroke-width="4.5"/>
+        <path d="M0 0 V-44 A44 44 0 0 0 -44 0 Z" fill="#1F3864"/>
+        <path d="M0 0 V44 A44 44 0 0 0 44 0 Z" fill="#1F3864"/>
+        <line x1="-60" y1="0" x2="60" y2="0" stroke="#2E75B6" stroke-width="3.5"/>
+        <line x1="0" y1="-60" x2="0" y2="60" stroke="#2E75B6" stroke-width="3.5"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="SG ÉTUDES, bureau d'études BTP, accueil">
+      <!-- version complète (écran large) -->
+      <svg class="plein" viewBox="0 0 620 180" role="img" aria-label="SG ÉTUDES, bureau d'études BTP">
+        <g transform="translate(10,0) scale(0.75)"><use href="#badge"/></g>
+        <text x="205" y="84" font-family="'Space Grotesk',Arial" font-weight="700" font-size="58" fill="#1F3864">SG ÉTUDES</text>
+        <text x="208" y="115" font-family="Manrope,Arial" font-weight="700" font-size="15.5" fill="#1F3864" letter-spacing="3.4">BUREAU D'ÉTUDES BTP</text>
+        <text x="208" y="140" font-family="Manrope,Arial" font-weight="600" font-size="13.5" fill="#2E75B6" letter-spacing="3">MOE · AMO · OPC · MÉTHODES</text>
+      </svg>
+      <!-- version courte (téléphone) : badge + nom -->
+      <svg class="court" viewBox="0 0 520 180" role="img" aria-label="SG ÉTUDES, bureau d'études BTP">
+        <g transform="translate(10,0) scale(0.75)"><use href="#badge"/></g>
+        <text x="205" y="112" font-family="'Space Grotesk',Arial" font-weight="700" font-size="58" fill="#1F3864">SG ÉTUDES</text>
+      </svg>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#methode">Méthode</a></li>
+        <li><a href="#dalon">Dalon</a></li>
+        <li><a class="cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<div id="top"></div>
+
+<!-- ACCROCHE -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="etiq">Bureau d'études BTP · La Réunion</div>
+      <h1>Un chantier <em>qui va droit.</em></h1>
+      <p class="lead">Le géomètre pose la mire, plante le jalon, et tout le monde sait où aller. Nous faisons la même chose pour vos projets : aider les gens à aller droit, de la première lecture des pièces à la réception.</p>
+      <div class="actions">
+        <a class="btn plein" href="#contact">Parler de votre projet</a>
+        <a class="btn" href="#missions">Voir nos missions</a>
+      </div>
+    </div>
+    <div class="visee" aria-hidden="true">
+      <!-- Mire, jalon et traits de cote : décor -->
+      <svg viewBox="0 0 400 440" fill="none">
+        <g stroke="#C9D2DD" stroke-width="1">
+          <line x1="20" y1="220" x2="380" y2="220" stroke-dasharray="3 5"/>
+          <line x1="200" y1="20" x2="200" y2="420" stroke-dasharray="3 5"/>
+          <circle cx="200" cy="220" r="150"/>
+          <circle cx="200" cy="220" r="100"/>
+        </g>
+        <g transform="translate(200,220) scale(1.5)">
+          <circle r="44" fill="#fff" stroke="#1F3864" stroke-width="4"/>
+          <path d="M0 0 V-44 A44 44 0 0 0 -44 0 Z" fill="#1F3864"/>
+          <path d="M0 0 V44 A44 44 0 0 0 44 0 Z" fill="#1F3864"/>
+          <line x1="-60" y1="0" x2="60" y2="0" stroke="#2E75B6" stroke-width="2"/>
+          <line x1="0" y1="-60" x2="0" y2="60" stroke="#2E75B6" stroke-width="2"/>
+        </g>
+        <!-- traits de cote -->
+        <g stroke="#1F3864" stroke-width="1.2">
+          <line x1="20" y1="404" x2="380" y2="404"/>
+          <line x1="20" y1="396" x2="20" y2="412"/><line x1="380" y1="396" x2="380" y2="412"/>
+          <line x1="20" y1="404" x2="30" y2="400"/><line x1="380" y1="404" x2="370" y2="408"/>
+        </g>
+        <text x="200" y="396" text-anchor="middle" font-family="Manrope" font-size="11" letter-spacing="3" fill="#2E75B6" font-weight="700">AXE · ALIGNEMENT · NIVEAU</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- MISSIONS -->
+<section id="missions">
+  <div class="wrap">
+    <div class="sec-t"><span class="n">01</span><h2>Missions</h2></div>
+    <div class="rule"></div>
+    <p class="intro">Cinq missions, du premier dessin à la réception. Chacune peut être confiée seule, ou avec les autres.</p>
+    <ul class="missions">
+      <li><span class="k">A</span><h3>Maîtrise d'œuvre<small>MOE</small></h3><p>Nous concevons l'ouvrage, rédigeons les pièces du marché et suivons les travaux jusqu'à la réception.</p></li>
+      <li><span class="k">B</span><h3>Assistance à maîtrise d'ouvrage<small>AMO</small></h3><p>Nous vous aidons à définir le besoin, à choisir et à décider, avec un avis technique indépendant.</p></li>
+      <li><span class="k">C</span><h3>OPC<small class="long">ORDONNANCEMENT · PILOTAGE · COORDINATION</small></h3><p>Nous tenons le planning, faisons parler les entreprises entre elles et relançons ce qui bloque.</p></li>
+      <li><span class="k">D</span><h3>Méthodes et synthèse</h3><p>Nous préparons le chantier avant qu'il commence : phasage, accès, interfaces entre corps d'état, plans de synthèse.</p></li>
+      <li><span class="k">E</span><h3>Économie de la construction</h3><p>Nous chiffrons, comparons les offres, contrôlons les situations et les avenants, pour que le prix reste tenu.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- MÉTHODE -->
+<section id="methode">
+  <div class="wrap">
+    <div class="sec-t"><span class="n">02</span><h2>Méthode</h2></div>
+    <div class="rule"></div>
+    <ol class="etapes">
+      <li><h3>Écouter et lire</h3><p>Nous écoutons votre besoin, puis nous lisons toutes les pièces : plans, CCTP, études, contraintes du site.</p></li>
+      <li><h3>Chiffrer juste</h3><p>Un prix fondé sur les quantités et les conditions réelles de l'île, avec les risques dits clairement.</p></li>
+      <li><h3>Piloter le chantier</h3><p>Planning, réunions, contrôles. Chaque écart est vu tôt et traité avant qu'il coûte.</p></li>
+      <li><h3>Rendre compte</h3><p>Des comptes rendus courts, des faits, des décisions à prendre. Vous savez où en est le projet.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- DALON -->
+<section id="dalon">
+  <div class="wrap">
+    <div class="sec-t"><span class="n">03</span><h2>Dalon</h2></div>
+    <div class="rule"></div>
+    <div class="marque">Logiciel</div>
+    <p>Dalon est le logiciel de gestion BTP édité par SG ÉTUDES. Il rassemble les chantiers, les prix, les comptes rendus et les documents au même endroit.</p>
+    <a class="btn blanc" href="https://dalon.pro" rel="noopener">Découvrir Dalon <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ZONE -->
+<section id="zone">
+  <div class="wrap">
+    <div class="sec-t"><span class="n">04</span><h2>Zone d'intervention</h2></div>
+    <div class="rule"></div>
+    <div class="zone">
+      <div class="gros" aria-hidden="true"><i></i><i></i><i></i><i></i>974</div>
+      <p>Nous intervenons sur toute La Réunion, du littoral aux cirques, pour des maîtres d'ouvrage publics et privés.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RÉFÉRENCES -->
+<section id="references" style="padding-top:0">
+  <div class="wrap">
+    <div class="refs">Références sur demande<small>Opérations suivies en maîtrise d'œuvre, OPC, méthodes et synthèse à La Réunion : la liste détaillée est envoyée avec chaque proposition.</small></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-t"><span class="n">05</span><h2>Contact</h2></div>
+    <div class="rule"></div>
+    <div class="contact">
+      <div>
+        <p class="intro" style="margin-bottom:26px">Un projet, un doute sur un dossier, une mission à confier ? Écrivez-nous. Nous répondons par écrit, avec des faits.</p>
+        <a class="btn plein" href="mailto:direction.sgetudes@gmail.com?subject=Demande%20d%27information">Écrire à SG ÉTUDES</a>
+      </div>
+      <dl>
+        <div><dt>Mail</dt><dd class="mail"><a href="mailto:direction.sgetudes@gmail.com">direction.sgetudes@gmail.com</a></dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+262693507162">0693 50 71 62</a></dd></div>
+        <div><dt>Adresse</dt><dd>18 rue des Eucalyptus, Piton Ravine Blanche<br>97418 La Plaine des Cafres, Le Tampon</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>SG ÉTUDES · Bureau d'études BTP · La Réunion</span>
+    <span><a href="#mentions">Mentions légales</a> &nbsp;·&nbsp; © 2026 SG ETUDES</span>
+    <div id="mentions" class="mentions"><b>Mentions légales</b> Éditeur : SG ÉTUDES, SARL au capital de 1 000 €, 18 rue des Eucalyptus, Piton Ravine Blanche, 97418 La Plaine des Cafres. SIRET 933 498 040 00015, RCS Saint-Pierre 933 498 040, APE 71.12B, TVA FR51 933 498 040. Directeur de la publication : Jean GIGANT, gérant. Hébergement : GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie et ne collecte aucune donnée ; les messages envoyés par mail servent seulement à vous répondre.</div>
+  </div>
+</footer>
+</body>
+</html>
